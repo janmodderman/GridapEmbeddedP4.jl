@@ -1,6 +1,6 @@
 /.DS_Store
 /.vscode
-/data
+data/
 *.vtu
 *.pvtu
 *.xlsx
