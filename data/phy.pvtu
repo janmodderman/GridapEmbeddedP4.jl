@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VTKFile type="PUnstructuredGrid" version="1.0" byte_order="LittleEndian">
+  <PUnstructuredGrid GhostLevel="0">
+    <Piece Source="phy/phy_1.vtu"/>
+    <PPoints>
+      <PDataArray type="Float64" Name="Points" NumberOfComponents="3"/>
+    </PPoints>
+    <PCellData>
+      <PDataArray type="Int32" Name="piece" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="cell" NumberOfComponents="1"/>
+    </PCellData>
+  </PUnstructuredGrid>
+</VTKFile>

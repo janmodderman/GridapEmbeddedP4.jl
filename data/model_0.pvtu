@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<VTKFile type="PUnstructuredGrid" version="1.0" byte_order="LittleEndian">
+  <PUnstructuredGrid GhostLevel="0">
+    <Piece Source="model_0/model_0_1.vtu"/>
+    <PPoints>
+      <PDataArray type="Float64" Name="Points" NumberOfComponents="3"/>
+    </PPoints>
+    <PCellData>
+      <PDataArray type="Int64" Name="tag_1" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="tag_2" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="tag_3" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="tag_4" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="tag_5" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="tag_6" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="tag_7" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="tag_8" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="interior" NumberOfComponents="1"/>
+      <PDataArray type="Int64" Name="boundary" NumberOfComponents="1"/>
+      <PDataArray type="Int32" Name="entity" NumberOfComponents="1"/>
+    </PCellData>
+  </PUnstructuredGrid>
+</VTKFile>
